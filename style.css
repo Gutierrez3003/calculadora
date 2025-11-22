@@ -1,0 +1,108 @@
+/* Reset e Geral */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: linear-gradient(135deg, #f0f0f0, #d0d0d0);
+    font-family: 'Arial', sans-serif;
+}
+
+.calculadora {
+    background: #fff;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+    width: 100%;
+    max-width: 400px;
+}
+
+/* Display */
+.display {
+    width: 100%;
+    height: 60px;
+    font-size: 2rem;
+    text-align: right;
+    padding: 10px;
+    border: none;
+    background: #f8f9fa;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+/* Botões - Grid Responsivo */
+.botoes {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+}
+
+.botao {
+    background: #e0e0e0;
+    border: none;
+    border-radius: 10px;
+    font-size: 1.5rem;
+    padding: 20px;
+    cursor: pointer;
+    transition: background 0.3s, transform 0.1s;
+}
+
+.botao:hover {
+    background: #d0d0d0;
+}
+
+.botao:active {
+    transform: scale(0.95);
+}
+
+.operador {
+    background: #ffd700;
+    color: #333;
+}
+
+.operador:hover {
+    background: #ffc700;
+}
+
+.igual {
+    background: #007bff;
+    color: white;
+    grid-row: span 2; /* Ocupa 2 linhas */
+}
+
+.igual:hover {
+    background: #0056b3;
+}
+
+.zero {
+    grid-column: span 2; /* Ocupa 2 colunas */
+}
+
+/* Responsivo para telas menores */
+@media (max-width: 480px) {
+    .calculadora {
+        padding: 15px;
+        max-width: 90%;
+    }
+    
+    .display {
+        font-size: 1.5rem;
+        height: 50px;
+    }
+    
+    .botao {
+        font-size: 1.2rem;
+        padding: 15px;
+    }
+    
+    .botoes {
+        gap: 10px;
+    }
+}
