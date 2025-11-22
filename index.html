@@ -1,39 +1,72 @@
 <!DOCTYPE html>
 <html lang="pt-br">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Calculadora Responsiva</title>
     <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
-    <div class="calculadora">
-        <input type="text" id="display" class="display" readonly>
-        <div class="botoes">
-            <button class="botao" onclick="limparDisplay()">C</button>
-            <button class="botao" onclick="apagarUltimo()">←</button>
-            <button class="botao operador" onclick="adicionarOperador('/')">/</button>
-            <button class="botao operador" onclick="adicionarOperador('*')">*</button>
-            
-            <button class="botao" onclick="adicionarNumero('7')">7</button>
-            <button class="botao" onclick="adicionarNumero('8')">8</button>
-            <button class="botao" onclick="adicionarNumero('9')">9</button>
-            <button class="botao operador" onclick="adicionarOperador('-')">-</button>
-            
-            <button class="botao" onclick="adicionarNumero('4')">4</button>
-            <button class="botao" onclick="adicionarNumero('5')">5</button>
-            <button class="botao" onclick="adicionarNumero('6')">6</button>
-            <button class="botao operador" onclick="adicionarOperador('+')">+</button>
-            
-            <button class="botao" onclick="adicionarNumero('1')">1</button>
-            <button class="botao" onclick="adicionarNumero('2')">2</button>
-            <button class="botao" onclick="adicionarNumero('3')">3</button>
-            <button class="botao igual" onclick="calcular()">=</button>
-            
+    <main class="calculadora" role="application" arial-label="Calculadora científica">
+        <div id="display" class="display" arial-live="polite">0</div>
+
+        <div class="botoes" role="grid">
+            <button class="botao limpar" onclick="limparDisplay()" aria-label="Limpar tudo">C</button>
+            <button class="botao apagar" onclick="apagarUltimo" aria-label="Apagar último caractere">←</button>
+            <button class="botao operador" onclick="adicionarOperador('/')" aria-label="Devidir">÷</button>
+            <button class="botao operador" onclick="adicionarOperador('*')" aria-label="Multiplicar">x</button>
+
+            <button class="botao numero" onclick="adicionarNumero('7')">7</button>
+            <button class="botao numero" onclick="adicionarNumero('8')">8</button>
+            <button class="botao numero" onclick="adicionarNumero('9')">9</button>
+            <button class="botao operador" onclick="adicionarOperador('-')" aria-label="Subtrair">−</button>
+
+            <button class="botao numero" onclick="adicionarNumero('4')">4</button>
+            <button class="botao numero" onclick="adicionarNumero('5')">5</button>
+            <button class="botao numero" onclick="adicionarNumero('6')">6</button>
+            <button class="botao operador" onclick="adicionarOperador('+')" aria-label="Somar">+</button>
+
+            <button class="botao numero" onclick="adicionarNumero('1')">1</button>
+            <button class="botao numero" onclick="adicionarNumero('2')">2</button>
+            <button class="botao numero" onclick="adicionarNumero('3')">3</button>
+            <button class="botao igual" onclick="calcular()" aria-label="Igual">=</button>
+
             <button class="botao zero" onclick="adicionarNumero('0')">0</button>
-            <button class="botao" onclick="adicionarPonto('.')">.</button>
+            <button class="botao numero" onclick="adicionarPonto()" aria-label="Ponto decimal">.</button>
+            <button class="botao parentese" onclick="adicionarParenteses('(')"> ( </button>
+            <button class="botao parentese" onclick="adicionarParenteses(')')"> ) </button>
         </div>
-    </div>
+    </main>
+
     <script src="script.js"></script>
 </body>
+
 </html>
+
+
+</div>
+
+
+
+</main>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</body>
